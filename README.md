@@ -22,3 +22,13 @@ python agent.py log "2026-01-10 R-201 PAH-201 again. Cause: TV-201 stuck. Fix: b
 
 ## Future scope
 Multi-unit plants, live DCS/SCADA alarm feed, shift handover summaries, audit reports with `reflect`.
+
+
+
+## Tools used
+
+- **Hindsight** (agent memory by Vectorize): retain and recall for incident history. https://github.com/vectorize-io/hindsight
+- **Band AI desktop**: used during development and testing of this project. https://www.band.ai
+- **Groq** LLM through the OpenAI-compatible API.
+
+Built with Code.in.
